@@ -31,7 +31,7 @@
     "@mastra/observability": "latest"
   },
   "devDependencies": {
-    "@types/node": "^24.10.9",
+    "@types/node": "^26.0.0",
     "concurrently": "^9.2.1",
     "dotenv": "^17.2.3",
     "mastra": "latest",
